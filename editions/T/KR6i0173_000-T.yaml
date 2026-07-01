@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0173/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說耶祇經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0542.xml
+    old_id: T14n0542
+hash: sha256:7d8823f6757aac25b620392af964b7c3b948afd1edbdcca2e985f5f6191cad3f

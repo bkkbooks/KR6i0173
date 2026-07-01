@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6i0173/v1
+canonical_location: https://kanripo.org/bkk/KR6i0173/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說耶祇經
+  identifiers:
+    alt_id:
+    - T14n0542
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0542.xml
+    old_id: T14n0542
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 宮
+  label: 宮
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0173_000.yaml, hash: 'sha256:7d8823f6757aac25b620392af964b7c3b948afd1edbdcca2e985f5f6191cad3f'}
+  - {seq: 1, filename: KR6i0173_001.yaml, hash: 'sha256:40961f262501e4bcd578eed34efe237bb39234c0b46ec3b30bd1c19ef147403f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0173_001.markers.yaml, hash: 'sha256:c53fbc4cf0576b950fc496cb3d8c25b2258965b7a3517a566b918b06085ecb3d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0173_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 809
+  label: 佛說耶祇經
+  type: juan
+  level: 1
+hash: sha256:9873f6efea3bd53e05bd68e7091973e688214b51f3a28de0c944be3e5dc8d3a7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
